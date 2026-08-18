@@ -8,10 +8,10 @@ O fluxo de compra foi desenvolvido com atenção especial à integridade do sald
 
 - Aplicação local: validada
 - Testes automatizados: 12 testes passando
-- Live Demo: ainda não publicada
-- Deploy planejado: Streamlit Community Cloud, Render e Neon PostgreSQL
+- Live Demo: [oktoberfestcontrol.streamlit.app](https://oktoberfestcontrol.streamlit.app/)
+- Deploy concluído: Streamlit Community Cloud, Render e Neon PostgreSQL
 
-> **Live Demo:** link será adicionado após a conclusão do deploy.
+👉 **[Acessar Live Demo](https://oktoberfestcontrol.streamlit.app/)**
 
 ## Funcionalidades
 
@@ -242,10 +242,10 @@ A API está preparada para ser servida por Gunicorn em ambiente Linux:
 gunicorn api.api:app --bind 0.0.0.0:$PORT
 ```
 
-O deploy ainda não foi configurado. A arquitetura planejada é:
+O deploy está concluído com a seguinte arquitetura:
 
 - frontend: Streamlit Community Cloud;
 - API: Render;
 - banco: Neon PostgreSQL.
 
-Os links públicos e o status da Live Demo serão atualizados após essa etapa.
+A aplicação está disponível em [oktoberfestcontrol.streamlit.app](https://oktoberfestcontrol.streamlit.app/).
