@@ -11,7 +11,7 @@ O fluxo de compra foi desenvolvido com atenção especial à integridade do sald
 - Live Demo: [oktoberfestcontrol.streamlit.app](https://oktoberfestcontrol.streamlit.app/)
 - Deploy concluído: Streamlit Community Cloud, Render e Neon PostgreSQL
 
-👉 **[Acessar Live Demo](https://oktoberfestcontrol.streamlit.app/)**
+👉 **[Acessar Live Demo](https://oktoberfestcontrol.streamlit.app/)** OBS: APÓS ACESSAR AGUARDE ALGUNS SEGUNDOS PARA A API "ACORDAR"
 
 ## Funcionalidades
 
